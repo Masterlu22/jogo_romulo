@@ -1,16 +1,22 @@
-# Godot 4+ specific ignores
+# Arquivos de build/sistema do Godot (NÃO devem ir ao repositório)
 .godot/
 .nomedia
 
-# Godot-specific ignores
-.import/
+# Configurações locais/exportação com dados sensíveis
 export.cfg
 export_credentials.cfg
 
-# Imported translations (automatically generated from CSV files)
+# Traduções geradas automaticamente a partir de CSVs
 *.translation
 
-# Mono-specific ignores
+# Ignora a pasta de cache de reimportação geral
+.import/
+
+# Mono / C# (se estiver usando C#)
 .mono/
 data_*/
 mono_crash.*.json
+
+# Arquivos do SO/Editores
+.DS_Store
+Thumbs.db
